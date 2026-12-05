@@ -4,6 +4,8 @@
 - What I did:
 - What broke:
 - How I fixed it:
+What broke: "SSH said 'Identity file not accessible', then 'Connection timed out'."
+How I fixed it: "I moved the key to .ssh and fixed its permissions with icacls. Then I updated the security group SSH rule to my new IP."
 
 ## Day 2 – Networking & security
 - What I did:
