@@ -24,6 +24,7 @@ How I fixed it: "I moved the key to .ssh and fixed its permissions with icacls. 
 
 ## Day 5 – Terraform
 - What I did:
+  I use variables and a tfvars file to avoid hardcoding. The code stays reusable, and environment-specific or private values stay out of Git.
 - What broke:
 - How I fixed it:
 
