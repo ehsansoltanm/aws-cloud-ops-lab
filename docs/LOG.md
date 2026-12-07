@@ -3,7 +3,7 @@
 ## Day 1 – Linux
 - What I did: Created an AWS account (Free plan) and a zero-spend budget alert. Created an SSH key pair (lab-key). Launched an Ubuntu 24.04 t3.micro EC2 in Stockholm (eu-north-1), with a security group that allows SSH only from my IP. Connected from Windows PowerShell with ssh and practised: whoami, pwd, hostname, ls -la, df -h, du -sh, free -h, top, ps aux, systemctl status, journalctl, ip a, ss -tulpn, ping. Stopped the instance at the end of each session.
 - What broke: SSH said "Identity file not accessible", then "Connection timed out".
-- How I fixed it: The key was still in Downloads, so I moved it to the .ssh folder and fixed its permissions with icacls. The timeout happened because my home IP had changed, so I updated the security group SSH rule to "My IP".
+- How I fixed it: The key was still in Downloads, so I moved it to the .ssh folder and fixed its permissions with icacls. The timeout happened because my home IP had changed, so I updated the security group SSH rule to "My IP. "The security group allows SSH only from my public IP /32. When my ISP changed my dynamic IP, SSH timed out, so I updated the inbound rule.".
 
 ## Day 2 – Networking & security
 - What I did:
