@@ -1,0 +1,8 @@
+# Crontab for user ubuntu on lab-server
+# Install: crontab -e  (paste the job lines)    Check: crontab -l
+# Times are in server time (UTC)
+#
+# m    h  dom mon dow  command
+*/15   *  *   *   *    /home/ubuntu/scripts/health_check.sh >> /home/ubuntu/logs/health.log 2>&1
+0      2  *   *   *    /home/ubuntu/scripts/backup.sh >> /home/ubuntu/logs/backup.log 2>&1
+*/5    *  *   *   *    /home/ubuntu/scripts/site_check.py >> /home/ubuntu/logs/site_check.log 2>&1
