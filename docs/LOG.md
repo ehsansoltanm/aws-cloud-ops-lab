@@ -65,3 +65,37 @@
 **What I did:**
 
 **What I still need to review:**
+
+
+
+---
+
+## Part B – Operations and security (12 Dec 2026)
+
+Full notes: [partB-operations-notes.md](partB-operations-notes.md)
+
+### What I did
+- Tested a real restore: downloaded the nightly backup from S3, extracted it to a
+  separate folder and compared it with `diff -r` (all SAME).
+- Simulated an outage (removed `index.html` → 403). `site_check.py` logged 3 ERROR
+  lines, then I restored the file from the backup → 200 OK.
+- Created an S3 lifecycle rule `delete-old-backups` (prefix `backups/`, expire after 7 days).
+- Secured the account: root with MFA, new IAM user `ehsan-admin` with its own MFA
+  for daily work.
+- Grafana alert "Disk usage high" (> 80 %) sends to Telegram. Tested Firing and Resolved.
+- Planned reboot for pending updates (`libc6`, `dbus`). All services came back by themselves.
+- Session Manager: logged in with port 22 closed, then restored the SSH rule for my IP.
+
+### What broke
+- Typo `/var/ww/html`.
+- Server got `AccessDenied` reading the lifecycle rules.
+- SSH timed out after my hotspot IP changed.
+- `ssh` could not find the key (ran it inside the server / from the wrong folder).
+- Telegram `getUpdates` returned 404, then an empty result.
+
+### How I fixed it
+- Corrected the path to `/var/www/html`.
+- AccessDenied was expected (least privilege): read the rules from CloudShell instead.
+- Updated the security group SSH rule to **My IP**.
+- Ran `ssh` on Windows with the path `.ssh\lab-key.pem`.
+- Fixed the URL (`bot<TOKEN>` joined), sent a message to the bot and refreshed.
