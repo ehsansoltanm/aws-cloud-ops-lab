@@ -1,0 +1,14 @@
+{
+  "Rules": [
+    {
+      "ID": "delete-old-backups",
+      "Status": "Enabled",
+      "Filter": {
+        "Prefix": "backups/"
+      },
+      "Expiration": {
+        "Days": 7
+      }
+    }
+  ]
+}
