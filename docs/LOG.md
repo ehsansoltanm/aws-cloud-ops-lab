@@ -10,6 +10,7 @@
 | 6 | Monitoring: Docker, Prometheus, Grafana | ✅ | [day6-monitoring-notes.md](day6-monitoring-notes.md) |
 | 7 | Interview practice | ⏳ | |
 
+
 ## Day 1 – Linux
 
 **What I did:** Created an AWS account (Free plan) and a zero-spend budget alert. Created an SSH key pair (`lab-key`). Launched an Ubuntu 24.04 t3.micro EC2 in Stockholm (eu-north-1), with a security group that allows SSH only from my IP. Connected from Windows PowerShell with ssh and practised: `whoami`, `pwd`, `hostname`, `ls -la`, `df -h`, `du -sh`, `free -h`, `top`, `ps aux`, `systemctl status`, `journalctl`, `ip a`, `ss -tulpn`, `ping`. Stopped the instance at the end of each session.
