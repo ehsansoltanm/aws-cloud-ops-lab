@@ -10,7 +10,5 @@ What I did:
 
 Everything is documented, including the commands, the mistakes and how I fixed them:
 https://github.com/ehsansoltanm/aws-cloud-ops-lab
-
 Next: more AWS and GCP practice.
-
 #Linux #AWS #Terraform #Docker #Prometheus #Grafana #SysAdmin
