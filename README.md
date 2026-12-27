@@ -7,7 +7,6 @@ What I did:
 • Built the same infrastructure as code with Terraform (plan, apply, destroy)
 • Set up monitoring with Docker Compose: Prometheus, node_exporter and Grafana
 • The dashboard showed the disk at 75%, so I resized the EBS volume online (growpart + resize2fs)
-
 Everything is documented, including the commands, the mistakes and how I fixed them:
 https://github.com/ehsansoltanm/aws-cloud-ops-lab
 Next: more AWS and GCP practice.
